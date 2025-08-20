@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?&family=Inter:opsz,wght@14..32,100..900&family=Jost:wght@100..900&family=Poppins:wght@400;500;600;700;800;900&display=swap');
+
+@import "tailwindcss";
+
+@theme{
+    --color-myprimary : #0C96E2;
+    --color-blackk : #1D2130;
+    --color-descriptiongray :#43495B;
+     --font-display: "Poppins", sans-serif;
+     --font-family: "Inter", sans-serif;
+     --color-darkMode :#1D2130;
+     --color-lightMode:#FFFFFF;
+     --color-bg :#0C96E299;
+     --color-butt :rgba(255, 255, 255, 0.6);
+     --color-hover : #0C96E2;
+     --color-bgcircal:#EFF2F7;
+     --color-parcentgray :#EDECEC;
+    --color-descriptioneducaton :#98A2B3;
+    --color-titeducaton :#344054;
+    --color-colordate : #A6A6A6;
+    --animate-wiggle: progress 0.4s ease-in-out forwards;
+}
+
+
+.fullscreen-img:fullscreen {
+  width: 100vw;
+  height: 100vh;
+  object-fit: contain;
+}
+@custom-variant dark (&:where(.dark, .dark *));
+
+@keyframes progress {
+    0%{
+        width: 0;
+        opacity: 1;
+    }
+    100%{
+        opacity: 1;
+    }
+}
